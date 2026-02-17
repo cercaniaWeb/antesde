@@ -1,0 +1,1011 @@
+Environment variable $DISPLAY not set, ignoring.
+Environment variable $XAUTHORITY not set, ignoring.
+2026-02-17 08:35:02 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+2026-02-17 08:35:02 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:35:02 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+sh: línea 1: /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1: No existe el fichero o el directorio
+2026-02-17 08:35:02 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:35:02 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+** Message: 08:35:02.843: configModel.vala:513: Loading Config: "/home/lrs/.config/swaync/config.json"
+SwayOSD LibInput Backend isn't available, waiting...
+** Message: 08:35:03.055: functions.vala:104: Loading CSS: "/etc/xdg/swaync/style.css"
+** Message: 08:35:03.057: functions.vala:117: Loading CSS: "/home/lrs/.config/swaync/style.css"
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+** (swaync:858): WARNING **: 08:35:03.071: baseWidget.vala:47: notifications: Config not found! Using default config...
+
+** Message: 08:35:03.072: factory.vala:55: Loading widget: title
+** Message: 08:35:03.073: factory.vala:55: Loading widget: label
+** Message: 08:35:03.074: factory.vala:55: Loading widget: buttons-grid
+** Message: 08:35:03.074: factory.vala:55: Loading widget: label
+** Message: 08:35:03.074: factory.vala:55: Loading widget: volume
+** Message: 08:35:03.074: factory.vala:55: Loading widget: label
+** Message: 08:35:03.078: factory.vala:55: Loading widget: backlight
+
+** (swaync:858): WARNING **: 08:35:03.078: baseWidget.vala:47: dnd: Config not found! Using default config...
+
+** Message: 08:35:03.079: factory.vala:55: Loading widget: dnd
+** Message: 08:35:03.079: factory.vala:17: Loading widget: widget-notifications
+
+** (swaync:858): WARNING **: 08:35:03.079: baseWidget.vala:47: notifications: Config not found! Using default config...
+
+2026-02-17 08:35:03 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:35:03 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(nm-applet:860): Gtk-CRITICAL **: 08:35:03.119: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:859): WARNING **: 08:35:03.228: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+2026-02-17 08:35:03 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:35:03 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Warning: 'app' is not in the list of known options, but still passed to Electron/Chromium.
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+[2134:2134:0217/083531.124988:ERROR:ui/gl/gl_surface_presentation_helper.cc:260] GetVSyncParametersIfAvailable() failed for 1 times!
+[2134:2134:0217/083531.129575:ERROR:ui/gl/gl_surface_presentation_helper.cc:260] GetVSyncParametersIfAvailable() failed for 2 times!
+Created TensorFlow Lite XNNPACK delegate for CPU.
+[2064:2101:0217/083535.619212:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[2134:2134:0217/083550.070901:ERROR:ui/gl/gl_surface_presentation_helper.cc:260] GetVSyncParametersIfAvailable() failed for 3 times!
+[2064:2101:0217/083558.526252:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#58 is a dynamic-sized tensor).
+[2064:2101:0217/083653.046129:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+00:02:39.735 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+[2064:2101:0217/083819.451756:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+[2064:2101:0217/084201.860675:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[2064:2064:0217/084439.884298:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+00:13:58.746 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: kernel bug: Touch jump detected and discarded.
+See https://wayland.freedesktop.org/libinput/doc/1.30.1/touchpad-jumping-cursors.html for details
+
+[2064:2101:0217/084905.153118:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Warning: 'app' is not in the list of known options, but still passed to Electron/Chromium.
+00:17:08.812 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.212 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.213 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.213 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.215 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.216 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.216 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.216 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.217 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.217 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.226 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.227 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:17:31.227 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+MESA-INTEL: warning: ../mesa-25.3.5/src/intel/vulkan/anv_formats.c:993: FINISHME: support more multi-planar formats with DRM modifiers
+MESA-INTEL: warning: ../mesa-25.3.5/src/intel/vulkan/anv_formats.c:959: FINISHME: support YUV colorspace with DRM format modifiers
+2026-02-17 08:54:04 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:54:04 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 08:54:04 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:54:04 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 08:54:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 08:54:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+2026-02-17 09:09:52 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:09:52 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:09:52 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:09:52 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:09:52 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:09:52 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:10:01 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:10:01 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+00:36:32.675 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: kernel bug: Touch jump detected and discarded.
+See https://wayland.freedesktop.org/libinput/doc/1.30.1/touchpad-jumping-cursors.html for details
+
+sh: línea 1: discord: orden no encontrada
+2026-02-17 09:11:34 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:11:34 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:11:34 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:11:34 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:11:51 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:11:51 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:12:34 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:12:34 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:12:34 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:12:34 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:12:44 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:12:44 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:12:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:12:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:8281): Helpers.IconFetcher-WARNING **: 09:12:58.305: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 25 25 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:12:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:12:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:13:27 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:13:27 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:13:29 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:13:29 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+tee: /home/lrs/Pictures/Screenshots/2026-02-17_09-13-29.png: No existe el fichero o el directorio
+2026-02-17 09:13:29 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:13:29 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:13:33 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:13:33 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:14:58 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+2026-02-17 09:14:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:14:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:14:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:14:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:14:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:14:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:14:58 - The XKEYBOARD keymap compiler (xkbcomp) reports:
+[swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpa> per.png” contains no data).Warning:          
+Unsupported maximum keycode 708, clipping.
+> 2026-02-17 09:14:58 -                   [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.pngX11 cannot support keycodes above 255.
+
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:14:58 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:14:58 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:15:00 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:00 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:8518): Helpers.IconFetcher-WARNING **: 09:15:00.235: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:15:00 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:00 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(process:8518): Helpers.IconFetcher-WARNING **: 09:15:04.419: Failed to load image: |aclocal-1.18| 24 24 Falló al abrir el archivo «aclocal-1.18»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:15:08 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:08 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:15:12 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:12 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:15:21 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:21 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:8673): Helpers.IconFetcher-WARNING **: 09:15:21.917: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:15:21 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:21 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:15:25 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:25 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:15:29 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:29 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:8796): Helpers.IconFetcher-WARNING **: 09:15:29.028: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:15:29 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:29 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:15:46 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:15:46 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:16:39 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:16:39 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:8938): Helpers.IconFetcher-WARNING **: 09:16:39.274: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:16:39 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:16:39 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:16:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:16:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:17:03 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:17:03 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:9069): Helpers.IconFetcher-WARNING **: 09:17:03.286: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:17:03 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:17:03 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:17:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:17:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+tee: /home/lrs/Pictures/Screenshots/2026-02-17_09-18-14.png: No existe el fichero o el directorio
+2026-02-17 09:18:14 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:18:14 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:18:14 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:18:14 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:18:21 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:18:21 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+00:45:31.952 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+2026-02-17 09:20:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:20:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:20:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:20:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:20:41 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:41 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:20:42 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:42 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+
+(process:9371): Helpers.IconFetcher-WARNING **: 09:20:42.566: Failed to load image: |/opt/chromium.org/thorium/thorium_shell.png| 24 24 Falló al abrir el archivo «/opt/chromium.org/thorium/thorium_shell.png»: No existe el fichero o el directorio ((nil))
+2026-02-17 09:20:42 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:42 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:20:51 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:51 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:20:53 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:20:53 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+00:46:23.169 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.761 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.762 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.763 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.765 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.765 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.765 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.766 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.766 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:46:25.766 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+2026-02-17 09:22:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:22:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:22:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+2026-02-17 09:22:05 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:05 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:22:07 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:07 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:07 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:07 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:13 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:13 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:14 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:14 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:14 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:14 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:22:18 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:22:18 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+[2064:2064:0217/092323.207095:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+00:55:34.595 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+[2064:2064:0217/093054.914596:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+[2064:2064:0217/093110.886296:ERROR:mojo/public/cpp/bindings/lib/interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+00:56:18.387 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+01:03:10.906 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: kernel bug: Touch jump detected and discarded.
+See https://wayland.freedesktop.org/libinput/doc/1.30.1/touchpad-jumping-cursors.html for details
+
+01:03:10.913 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: kernel bug: Touch jump detected and discarded.
+See https://wayland.freedesktop.org/libinput/doc/1.30.1/touchpad-jumping-cursors.html for details
+
+01:03:16.070 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+2026-02-17 09:44:17 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:44:17 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:44:17 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:44:17 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:44:26 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:44:26 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+2026-02-17 09:46:47 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:46:47 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:46:47 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:46:47 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:46:57 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:46:57 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:49:17 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:49:17 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:49:17 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:49:17 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+2026-02-17 09:49:27 - [swaybg-1.2.1/background-image.c:30] Failed to load background image (Image file “/home/lrs/Pictures/Wallpapers/default_wallpaper.png” contains no data).
+2026-02-17 09:49:27 - [swaybg-1.2.1/main.c:610] Failed to load image: /home/lrs/Pictures/Wallpapers/default_wallpaper.png
+Traceback (most recent call last):
+  File "/home/lrs/.config/waybar/scripts/weather.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+2026-02-17 09:52:16 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+(nm-applet:860): Gtk-CRITICAL **: 09:52:16.658: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:51023): WARNING **: 09:52:16.737: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+Gdk-Message: 09:52:28.030: Error flushing display: Tubería rota
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+** (waybar:859): WARNING **: 09:52:28.037: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+
+** (waybar:859): WARNING **: 09:52:28.037: Status Notifier Host with bus name ':1.8' and object path '/StatusNotifierHost/0' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:52:28 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+(nm-applet:860): Gtk-CRITICAL **: 09:52:28.237: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:51106): WARNING **: 09:52:28.321: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+2026-02-17 09:52:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+Gdk-Message: 09:52:34.375: Error flushing display: Tubería rota
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+** (waybar:859): WARNING **: 09:52:34.382: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+
+** (waybar:859): WARNING **: 09:52:34.382: Status Notifier Host with bus name ':1.8' and object path '/StatusNotifierHost/0' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+(nm-applet:860): Gtk-CRITICAL **: 09:52:34.569: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:51156): WARNING **: 09:52:34.647: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+2026-02-17 09:52:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+Gdk-Message: 09:52:34.809: Lost connection to Wayland compositor.
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+** (waybar:859): WARNING **: 09:52:34.829: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+
+** (waybar:859): WARNING **: 09:52:34.832: Status Notifier Host with bus name ':1.8' and object path '/StatusNotifierHost/0' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+01:17:33.843 [ERROR] [wlr] [libinput] event2  - AT Translated Set 2 keyboard: client bug: event processing lagging behind by 25ms, your system is too slow
+
+2026-02-17 09:52:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+** (waybar:51223): WARNING **: 09:52:35.166: It appears your Wayland compositor does not support the Layer Shell protocol
+
+** (waybar:51223): WARNING **: 09:52:35.166: It appears your Wayland compositor does not support the XDG Shell stable protocol
+2026-02-17 09:52:35 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+(nm-applet:860): Gtk-CRITICAL **: 09:52:35.375: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:51246): WARNING **: 09:52:35.387: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+01:18:31.810 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: kernel bug: Touch jump detected and discarded.
+See https://wayland.freedesktop.org/libinput/doc/1.30.1/touchpad-jumping-cursors.html for details
+
+01:18:31.810 [ERROR] [wlr] [libinput] event7  - FTCS0038:00 2808:0101 Touchpad: WARNING: log rate limit exceeded (5 msgs per 24h). Discarding future messages.
+
+Gdk-Message: 09:53:44.738: Error flushing display: Tubería rota
+
+** (waybar:859): WARNING **: 09:53:44.756: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+
+** (waybar:859): WARNING **: 09:53:44.756: Status Notifier Host with bus name ':1.8' and object path '/StatusNotifierHost/0' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+2026-02-17 09:53:44 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+
+(nm-applet:860): Gtk-CRITICAL **: 09:53:45.071: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+
+** (waybar:51419): WARNING **: 09:53:45.150: Status Notifier Item with bus name ':1.3' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+warn: client.c:373: /run/user/1000/foot-wayland-1.sock: failed to connect, will now try /run/user/1000/foot.sock
+warn: client.c:380: /run/user/1000/foot.sock: failed to connect, will now try /tmp/foot.sock
+ err: client.c:386: failed to connect (is 'foot --server' running?): No such file or directory
+
+(nm-applet:860): Gtk-CRITICAL **: 09:54:03.652: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed

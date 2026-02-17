@@ -1,0 +1,8 @@
+{
+    "phptools.activate.title": "Activate License",
+    "phptools.releasenotes.title": "Release Notes",
+    "phptools.todo.search.title": "Search todo ...",
+    "phptools.selectPhpVersion.title": "Select PHP version ...",
+
+    "capabilities.virtualWorkspaces.description": "In virtual workspaces, not all files might be loaded and resolving and finding references might be limited."
+}

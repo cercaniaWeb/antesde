@@ -1,0 +1,17 @@
+# Escaneo y Conexión
+ble.recon on
+sleep 5
+ble.enum 54:55:D5:1E:BB:CB
+sleep 2
+
+# Activación de Canales (Salud y Sistema)
+ble.write 54:55:D5:1E:BB:CB 002f 0100
+ble.write 54:55:D5:1E:BB:CB 0013 0100
+
+# Activación de Canales (Notificaciones y HID)
+ble.write 54:55:D5:1E:BB:CB 005a 0100
+ble.write 54:55:D5:1E:BB:CB 005f 0100
+ble.write 54:55:D5:1E:BB:CB 0063 0100
+
+# Mantener la conexión abierta
+set ble.recon off

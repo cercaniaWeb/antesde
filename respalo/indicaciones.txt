@@ -1,0 +1,2 @@
+Para usarlo en el futuro:
+Simplemente corre sudo bettercap -iface wlan0 -caplet /home/lrs/huawei_total.cap mientras btmon graba en la otra terminal.

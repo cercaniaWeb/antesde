@@ -1,0 +1,239 @@
+Environment variable $DISPLAY not set, ignoring.
+Environment variable $XAUTHORITY not set, ignoring.
+2026-02-17 09:57:04 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+warn: wayland.c:1794: compositor does not implement the XDG toplevel icon protocol
+warn: wayland.c:2476: compositor does not implement the XDG system bell protocol
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+Error: Recurso no disponible temporalmente (os error 11)
+warn: terminal.c:2029: slave exited with signal 1 (Hangup)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+Error: Recurso no disponible temporalmente (os error 11)
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+00:27:15.404 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.405 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.405 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.407 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.407 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.407 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.407 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.408 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:15.408 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+warn: terminal.c:2029: slave exited with signal 1 (Hangup)
+warn: render.c:1405: /usr/share/pixmaps/antigravity.png: PNG is too large (1024x1024); downscaling using a less precise filter (fast)
+Warning: 'app' is not in the list of known options, but still passed to Electron/Chromium.
+00:27:53.111 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:53.112 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.808 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.815 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.816 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.816 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.816 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.816 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:27:55.817 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+2026-02-17 10:25:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+Gdk-Message: 10:25:34.489: Error flushing display: Tubería rota
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+00:00:00.173 [ERROR] [swaybar/bar.c:465] Wayland display poll error
+2026-02-17 10:25:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+00:00:00.137 [ERROR] [swaybar/bar.c:465] Wayland display poll error
+2026-02-17 10:25:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+00:00:00.127 [ERROR] [swaybar/bar.c:465] Wayland display poll error
+2026-02-17 10:25:34 - [swaybg-1.2.1/main.c:282] Found config * for output eDP-1 (BOE 0x08C2)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+00:28:32.060 [ERROR] [wlr] [libinput] event2  - AT Translated Set 2 keyboard: client bug: event processing lagging behind by 25ms, your system is too slow
+
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Virtual modifier Hyper multiply defined
+>                   Using 0, ignoring 0
+> Warning:          Virtual modifier ScrollLock multiply defined
+>                   Using 0, ignoring 0
+Errors from xkbcomp are not fatal to the X server
+Warning: 'app' is not in the list of known options, but still passed to Electron/Chromium.
+00:29:08.199 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.200 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.201 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.203 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.203 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.203 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.203 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.204 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:29:08.204 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+warn: wayland.c:1794: compositor does not implement the XDG toplevel icon protocol
+warn: wayland.c:2476: compositor does not implement the XDG system bell protocol
+00:34:02.027 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:36:05.822 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:38:09.855 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:38:19.289 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:38:24.948 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:40:34.196 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:40:42.661 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property
+00:41:19.160 [ERROR] [wlr] [xwayland/xwm.c:1410] Failed to get window property

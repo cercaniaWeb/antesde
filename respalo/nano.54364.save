@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Antigravity Skills Dashboard</title>
+    <style>
+        :root {
+            --bg-deep: #0a0a0c;
+            --card-bg: #141417;
+            --accent: #6366f1;
+            --text-main: #e2e8f0;
+            --code-bg: #000000;
+        }
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+        }
+        .jetbrains { font-family: 'JetBrains Mono', monospace; }
+        .skill-card {
+            background: var(--card-bg);
+            border: 1px solid #27272a;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .skill-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.2);
+        }
+        .copy-btn {
+            background: linear-gradient(45deg, #4f46e5, #6366f1);
+        }
+        .copy-btn:active { transform: scale(0.95); }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--bg-deep); }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen p-6 md:p-12">
+
+    <header class="max-w-6xl mx-auto mb-12 text-center">
+        <h1 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 mb-2">
+            Antigravity Skills
+        </h1>
+        <p class="text-zinc-500 uppercase tracking-widest text-xs font-semibold">Workflow de acceso directo • Sway WM</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <div class="skill-card p-6 rounded-2xl flex flex-col justify-between">
+            <div>
+                <div class="flex justify-between items-start mb-4">
+                    <h2 class="text-xl font-bold text-white uppercase tracking-tight">@[universal-tester]</h2>
+                    <span class="px-2 py-1 rounded text-[10px] bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">QA SENIOR</span>
+                </div>
+                <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                    Auditoría 360° de aplicaciones web. Detecta errores visuales, de lógica en formularios y estabilidad en despliegues de Vercel.
+                </p>
+                <div class="relative group">
+                    <div class="absolute -top-3 left-3 px-2 bg-black text-[10px] text-zinc-500 jetbrains">PROMPT</div>
+                    <pre id="prompt-tester" class="jetbrains text-sm text-indigo-300 bg-black p-4 rounded-lg mb-4 border border-zinc-800 overflow-x-auto">@[universal-tester] Realiza un escaneo completo de la URL: [PEGAR_LINK]. Revisa UI/UX, flujos críticos y reporta errores en tabla.</pre>
+                </div>
+            </div>
+            <button onclick="copyText('prompt-tester', this)" class="copy-btn w-full py-3 rounded-xl font-bold text-white transition-all hover:brightness-110 flex items-center justify-center gap-2">
+                <span>COPIAR PROMPT</span>
+            </button>
+        </div>
+
+        <div class="skill-card p-6 rounded-2xl flex flex-col justify-between">
+            <div>
+                <div class="flex justify-between items-start mb-4">
+                    <h2 class="text-xl font-bold text-white uppercase tracking-tight">@[frontend-design]</h2>
+                    <span class="px-2 py-1 rounded text-[10px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">UI EXPERT</span>
+                </div>
+                <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                    Especialista en interfaces de alta fidelidad. Crea componentes modernos usando Tailwind, React y filosofías de diseño limpio.
+                </p>
+                <div class="relative group">
+                    <div class="absolute -top-3 left-3 px-2 bg-black text-[10px] text-zinc-500 jetbrains">PROMPT</div>
+                    <pre id="prompt-ui" class="jetbrains text-sm text-emerald-300 bg-black p-4 rounded-lg mb-4 border border-zinc-800 overflow-x-auto">@[frontend-design] Crea una interfaz de [COMPONENTE] con tema oscuro, responsive y animaciones refinadas.</pre>
+                </div>
+            </div>
+            <button onclick="copyText('prompt-ui', this)" class="copy-btn w-full py-3 rounded-xl font-bold text-white transition-all hover:brightness-110 flex items-center justify-center gap-2">
+                <span>COPIAR PROMPT</span>
+            </button>
+        </div>
+
+    </main>
+
+    <script>
+        function copyText(id, btn) {
+            const text = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = btn.innerHTML;
+                btn.innerHTML = "<span>✓ COPIADO</span>";
+                btn.classList.replace('bg-indigo-600', 'bg-emerald-600');
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.replace('bg-emerald-600', 'bg-indigo-600');
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
